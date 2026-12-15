@@ -2,7 +2,7 @@
 
 <div align="center">
   
-*Liste auto-générée le 14/12/2026 · Mise à jour quotidienne*
+*Liste auto-générée le 15/12/2026 · Mise à jour quotidienne*
 
 </div>
 
@@ -94,6 +94,6 @@ votre-projet-dsq/
 <div align="center">
 
 *Cette page est générée automatiquement par un workflow GitHub Actions.*  
-*Dernière mise à jour : 14/12/2026 à 03:05*
+*Dernière mise à jour : 15/12/2026 à 09:24*
 
 </div>
